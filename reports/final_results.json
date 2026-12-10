@@ -1,0 +1,314 @@
+{
+  "train": {
+    "cutoffs": 27,
+    "visitor_weeks": 7669,
+    "candidates": 621202,
+    "positives_in_candidates": 4975
+  },
+  "variants": {
+    "without_heavy_visitors": {
+      "cutoff": "2015-09-07",
+      "visitors": 230,
+      "heavy_visitors_in_window": 27,
+      "candidates": 18378,
+      "candidate_recall": {
+        "all_sources": 0.4242,
+        "from_recent": 0.3284,
+        "from_covisit": 0.2344,
+        "from_popular": 0.042,
+        "from_category": 0.241,
+        "relevant_pairs": 481,
+        "relevant_items_never_seen_before_cutoff": 0.2121,
+        "relevant_pairs_in_candidates": 149
+      },
+      "metrics_at_k": {
+        "popularity": {
+          "recall": {
+            "mean": 0.0324,
+            "low": 0.013,
+            "high": 0.0539
+          },
+          "ndcg": {
+            "mean": 0.0157,
+            "low": 0.0052,
+            "high": 0.0267
+          },
+          "map": {
+            "mean": 0.0098,
+            "low": 0.0026,
+            "high": 0.0179
+          }
+        },
+        "recently_viewed": {
+          "recall": {
+            "mean": 0.3483,
+            "low": 0.2954,
+            "high": 0.4099
+          },
+          "ndcg": {
+            "mean": 0.2932,
+            "low": 0.2462,
+            "high": 0.3493
+          },
+          "map": {
+            "mean": 0.2639,
+            "low": 0.2164,
+            "high": 0.3186
+          }
+        },
+        "covisit_only": {
+          "recall": {
+            "mean": 0.2284,
+            "low": 0.1829,
+            "high": 0.2787
+          },
+          "ndcg": {
+            "mean": 0.1059,
+            "low": 0.0824,
+            "high": 0.1329
+          },
+          "map": {
+            "mean": 0.0615,
+            "low": 0.043,
+            "high": 0.0831
+          }
+        },
+        "category_popularity": {
+          "recall": {
+            "mean": 0.2292,
+            "low": 0.1823,
+            "high": 0.2821
+          },
+          "ndcg": {
+            "mean": 0.1386,
+            "low": 0.1052,
+            "high": 0.1755
+          },
+          "map": {
+            "mean": 0.105,
+            "low": 0.0735,
+            "high": 0.1401
+          }
+        },
+        "two_stage_ranker": {
+          "recall": {
+            "mean": 0.382,
+            "low": 0.3267,
+            "high": 0.4465
+          },
+          "ndcg": {
+            "mean": 0.3121,
+            "low": 0.2653,
+            "high": 0.3659
+          },
+          "map": {
+            "mean": 0.2759,
+            "low": 0.2295,
+            "high": 0.329
+          }
+        }
+      },
+      "ranker_minus_recently_viewed": {
+        "recall": {
+          "mean": 0.0337,
+          "low": 0.0065,
+          "high": 0.0631
+        },
+        "ndcg": {
+          "mean": 0.019,
+          "low": 0.0015,
+          "high": 0.0363
+        },
+        "map": {
+          "mean": 0.0121,
+          "low": -0.0076,
+          "high": 0.031
+        }
+      },
+      "recall_by_history_size": {
+        "1-2": {
+          "visitors": 90,
+          "recall": {
+            "popularity": 0.0222,
+            "recently_viewed": 0.3519,
+            "covisit_only": 0.1259,
+            "category_popularity": 0.1926,
+            "two_stage_ranker": 0.3852
+          }
+        },
+        "3-9": {
+          "visitors": 78,
+          "recall": {
+            "popularity": 0.0385,
+            "recently_viewed": 0.3333,
+            "covisit_only": 0.259,
+            "category_popularity": 0.3103,
+            "two_stage_ranker": 0.3872
+          }
+        },
+        "10+": {
+          "visitors": 62,
+          "recall": {
+            "popularity": 0.0395,
+            "recently_viewed": 0.3619,
+            "covisit_only": 0.3388,
+            "category_popularity": 0.1804,
+            "two_stage_ranker": 0.3709
+          }
+        }
+      }
+    },
+    "with_heavy_visitors": {
+      "cutoff": "2015-09-07",
+      "visitors": 242,
+      "heavy_visitors_in_window": 27,
+      "candidates": 19978,
+      "candidate_recall": {
+        "all_sources": 0.4122,
+        "from_recent": 0.318,
+        "from_covisit": 0.2228,
+        "from_popular": 0.044,
+        "from_category": 0.2295,
+        "relevant_pairs": 685,
+        "relevant_items_never_seen_before_cutoff": 0.1664,
+        "relevant_pairs_in_candidates": 162
+      },
+      "metrics_at_k": {
+        "popularity": {
+          "recall": {
+            "mean": 0.0349,
+            "low": 0.0164,
+            "high": 0.0564
+          },
+          "ndcg": {
+            "mean": 0.0186,
+            "low": 0.0092,
+            "high": 0.0297
+          },
+          "map": {
+            "mean": 0.0106,
+            "low": 0.0041,
+            "high": 0.0185
+          }
+        },
+        "recently_viewed": {
+          "recall": {
+            "mean": 0.3366,
+            "low": 0.2827,
+            "high": 0.3956
+          },
+          "ndcg": {
+            "mean": 0.2836,
+            "low": 0.2344,
+            "high": 0.3353
+          },
+          "map": {
+            "mean": 0.2551,
+            "low": 0.2054,
+            "high": 0.3066
+          }
+        },
+        "covisit_only": {
+          "recall": {
+            "mean": 0.2171,
+            "low": 0.1653,
+            "high": 0.272
+          },
+          "ndcg": {
+            "mean": 0.1007,
+            "low": 0.0759,
+            "high": 0.1282
+          },
+          "map": {
+            "mean": 0.0585,
+            "low": 0.0407,
+            "high": 0.079
+          }
+        },
+        "category_popularity": {
+          "recall": {
+            "mean": 0.2182,
+            "low": 0.1677,
+            "high": 0.2671
+          },
+          "ndcg": {
+            "mean": 0.1323,
+            "low": 0.0967,
+            "high": 0.1677
+          },
+          "map": {
+            "mean": 0.0999,
+            "low": 0.0675,
+            "high": 0.1317
+          }
+        },
+        "two_stage_ranker": {
+          "recall": {
+            "mean": 0.3675,
+            "low": 0.3111,
+            "high": 0.4295
+          },
+          "ndcg": {
+            "mean": 0.3015,
+            "low": 0.251,
+            "high": 0.3549
+          },
+          "map": {
+            "mean": 0.2666,
+            "low": 0.216,
+            "high": 0.3207
+          }
+        }
+      },
+      "ranker_minus_recently_viewed": {
+        "recall": {
+          "mean": 0.0309,
+          "low": 0.0047,
+          "high": 0.0608
+        },
+        "ndcg": {
+          "mean": 0.018,
+          "low": -0.0002,
+          "high": 0.0355
+        },
+        "map": {
+          "mean": 0.0115,
+          "low": -0.0079,
+          "high": 0.0289
+        }
+      },
+      "recall_by_history_size": {
+        "1-2": {
+          "visitors": 90,
+          "recall": {
+            "popularity": 0.0222,
+            "recently_viewed": 0.3519,
+            "covisit_only": 0.1259,
+            "category_popularity": 0.1926,
+            "two_stage_ranker": 0.3852
+          }
+        },
+        "3-9": {
+          "visitors": 78,
+          "recall": {
+            "popularity": 0.0385,
+            "recently_viewed": 0.3333,
+            "covisit_only": 0.259,
+            "category_popularity": 0.3103,
+            "two_stage_ranker": 0.3872
+          }
+        },
+        "10+": {
+          "visitors": 74,
+          "recall": {
+            "popularity": 0.0467,
+            "recently_viewed": 0.3216,
+            "covisit_only": 0.2839,
+            "category_popularity": 0.1523,
+            "two_stage_ranker": 0.3252
+          }
+        }
+      }
+    }
+  }
+}
